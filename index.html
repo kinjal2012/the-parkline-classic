@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17130f">
+<meta name="description" content="THE PARKLINE CLASSIC, Agartala. Explore signature dishes, the complete menu, guest reviews and location.">
+<title>THE PARKLINE CLASSIC | Agartala</title>
+<style>
+:root{
+  --ink:#19140f;
+  --cream:#f6efe2;
+  --paper:#fbf8f1;
+  --gold:#cba451;
+  --gold2:#e8cf8d;
+  --wine:#7d2d25;
+  --wine2:#9a3a30;
+  --green:#0e211c;
+  --green2:#132d26;
+  --muted:#756e63;
+  --line:rgba(35,26,18,.13);
+  --shadow:0 22px 70px rgba(25,18,12,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:Georgia,"Times New Roman",serif;background:var(--paper);line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,a{font:inherit}
+.container{width:min(1200px,92vw);margin:auto}
+.topbar{background:#0b120f;color:#e7dcc5;font:600 12px/1.4 Arial,sans-serif;letter-spacing:.04em}
+.topbar .inner{display:flex;justify-content:space-between;gap:20px;padding:8px 0}
+header{position:sticky;top:0;z-index:20;background:rgba(18,15,12,.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(203,164,81,.22)}
+.nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.logo{color:#f5dc94;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo-mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:20px}
+.logo-title{font-size:22px;letter-spacing:.08em;line-height:1}
+.logo-sub{font:11px Arial,sans-serif;letter-spacing:.22em;color:#dfcc95;margin-top:5px}
+.navlinks{display:flex;align-items:center;gap:25px;font:600 13px Arial,sans-serif;color:#f5ebd7}
+.navlinks a{text-decoration:none}
+.navlinks a:hover{color:var(--gold2)}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:7px;padding:12px 18px;text-decoration:none;font:700 13px Arial,sans-serif;letter-spacing:.02em;transition:.2s ease;cursor:pointer}
+.cta-wine{background:var(--wine);color:#fff;border:1px solid rgba(255,255,255,.05)}
+.cta-wine:hover{background:var(--wine2);transform:translateY(-1px)}
+.cta-gold{background:var(--gold2);color:var(--green);border:1px solid rgba(255,255,255,.15)}
+.cta-gold:hover{filter:brightness(1.03);transform:translateY(-1px)}
+.hero{position:relative;min-height:670px;display:flex;align-items:center;overflow:hidden;background:#120e0a}
+.hero-bg{position:absolute;inset:0;background:
+linear-gradient(90deg,rgba(9,8,6,.93) 0%,rgba(9,8,6,.67) 47%,rgba(9,8,6,.25) 100%),
+linear-gradient(180deg,rgba(9,8,6,.25),rgba(9,8,6,.75)),
+url('assets/menu/menu-07.jpg') center/cover no-repeat;
+filter:saturate(.78)}
+.hero-content{position:relative;z-index:2;color:#fff;max-width:700px;padding:80px 0}
+.script{font-family:"Brush Script MT","Segoe Script",cursive;font-style:italic;font-size:clamp(2.2rem,5vw,4.8rem);color:#fff;line-height:1;margin-bottom:4px}
+.hero h1{font-size:clamp(3.3rem,7vw,6rem);letter-spacing:.02em;line-height:.92;margin:0 0 18px;color:#f4d77f;text-transform:uppercase}
+.hero p{font-size:1.12rem;color:#f2eee5;max-width:650px;margin:0 0 28px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.rating-card{position:absolute;right:6%;top:50%;transform:translateY(-50%);z-index:2;background:rgba(17,14,10,.76);border:1px solid rgba(203,164,81,.65);border-radius:18px;padding:22px 26px;color:#fff;text-align:center;backdrop-filter:blur(7px)}
+.rating-card .g{font:800 22px Arial,sans-serif;color:#fff}
+.rating-card .stars{color:#e8b737;letter-spacing:4px;font-size:19px;margin:5px 0}
+.rating-card small{font:12px Arial,sans-serif;color:#ddd6c6}
+.trust{background:#0c1a16;color:#f4e9cf;border-bottom:1px solid rgba(203,164,81,.23)}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.trust-item{display:flex;align-items:center;gap:12px;justify-content:center;padding:21px 12px;border-right:1px solid rgba(203,164,81,.3);font-size:1rem}
+.trust-item:last-child{border-right:0}
+.trust-icon{width:38px;height:38px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:Arial,sans-serif;font-weight:700}
+.section{padding:82px 0}
+.section-head{text-align:center;margin-bottom:34px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:#b67e23;font:700 13px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.eyebrow:before,.eyebrow:after{content:"";width:35px;height:1px;background:#b67e23}
+.section-head h2{font-size:clamp(2.2rem,4.5vw,3.3rem);margin:10px 0 9px}
+.section-head p{max-width:670px;margin:0 auto;color:var(--muted);font:16px/1.65 Arial,sans-serif}
+.signature{background:var(--cream)}
+.dishes{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.dish-card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 7px 24px rgba(50,34,20,.08);transition:.2s ease}
+.dish-card:hover{transform:translateY(-3px);box-shadow:0 12px 34px rgba(50,34,20,.12)}
+.dish-image{position:relative;height:235px;overflow:hidden;background:#d7c7ae}
+.dish-image img{width:100%;height:100%;object-fit:cover}
+.dish-image:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(11,9,6,.52),rgba(11,9,6,0) 58%)}
+.dish-label{padding:12px 10px 15px;text-align:center}
+.dish-label h3{font-size:17px;line-height:1.1;margin:0 0 4px}
+.dish-label span{font:700 9px Arial,sans-serif;letter-spacing:.14em;color:#a66d18;text-transform:uppercase}
+.center{display:flex;justify-content:center;margin-top:25px}
+.about{background:var(--green);color:#fff}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.about h2{color:#f1d783;font-size:3rem;margin:0 0 13px}
+.about p{color:#d6dfda;font:16px/1.75 Arial,sans-serif}
+.about-photo{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(203,164,81,.45);background:#17362e}
+.about-photo img{width:100%;height:420px;object-fit:cover}
+.about-points{display:grid;grid-template-columns:repeat(3,1fr);margin-top:26px;border:1px solid rgba(203,164,81,.45);border-radius:12px;overflow:hidden}
+.about-point{padding:18px 11px;text-align:center;border-right:1px solid rgba(203,164,81,.45)}
+.about-point:last-child{border-right:0}
+.about-point b{display:block;color:#f0d58c;font-size:13px;margin-top:6px}
+.reviews{background:#f7f0e4}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.review{background:#fffdf8;border:1px solid var(--line);border-radius:15px;padding:24px;box-shadow:0 7px 25px rgba(50,34,20,.05)}
+.review-top{display:flex;gap:11px;align-items:center}
+.avatar{width:43px;height:43px;border-radius:50%;display:grid;place-items:center;background:#f3d8b8;color:#6a332a;font:700 16px Arial,sans-serif}
+.review-top strong{display:block;font:700 15px Arial,sans-serif}
+.review-top small{font:12px Arial,sans-serif;color:#777}
+.review-stars{color:#df9f16;letter-spacing:3px;margin:15px 0 7px}
+.review blockquote{margin:0;color:#443e34;font:15px/1.7 Arial,sans-serif}
+.menu-banner{background:#17130f;color:#fff}
+.menu-banner h2{color:#f1d783}
+.menu-banner p{color:#d5cbc0;font:15px Arial,sans-serif;max-width:700px;margin:0 auto}
+.visit{background:#0c1a16;color:#fff}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+.visit-card{border:1px solid rgba(203,164,81,.35);border-radius:18px;padding:28px;background:rgba(255,255,255,.03)}
+.visit-card h2{color:#f0d783;margin:0 0 15px;font-size:2.5rem}
+.info-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:13px;font:14px Arial,sans-serif}
+.info-list li{padding-bottom:13px;border-bottom:1px solid rgba(255,255,255,.09)}
+.info-list strong{color:#fff;margin-right:10px}
+.map{min-height:360px;border-radius:18px;overflow:hidden;border:1px solid rgba(203,164,81,.35)}
+.map iframe{width:100%;height:100%;min-height:360px;border:0}
+footer{background:#070f0c;color:#c9c0b2;padding:25px 0;font:12px Arial,sans-serif}
+.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.footer-row a{color:#e3c477;text-decoration:none}
+#menuModal{position:fixed;inset:0;display:none;z-index:60;background:rgba(5,8,7,.93);backdrop-filter:blur(6px);overflow:auto;padding:26px}
+#menuModal.open{display:block}
+.modal-inner{max-width:1240px;margin:auto}
+.modal-top{display:flex;justify-content:space-between;gap:18px;align-items:center;margin-bottom:18px}
+.modal-top h2{color:#f3d681;margin:0;font-size:2rem}
+.menu-close{width:42px;height:42px;border-radius:50%;border:1px solid #cba451;background:transparent;color:#fff;font-size:22px;cursor:pointer}
+.menu-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.menu-gallery figure{margin:0;background:#fff;border-radius:12px;overflow:hidden;cursor:zoom-in}
+.menu-gallery img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.menu-gallery figcaption{padding:8px 11px;font:700 11px Arial,sans-serif;color:#42392e;background:#fff}
+#photoModal{position:fixed;inset:0;display:none;z-index:70;background:rgba(0,0,0,.9);align-items:center;justify-content:center;padding:22px}
+#photoModal.open{display:flex}
+#photoModal img{max-width:94vw;max-height:90vh;border-radius:10px}
+@media (max-width:1000px){
+  .dishes{grid-template-columns:repeat(3,1fr)}
+  .rating-card{right:3%;top:18%;transform:none}
+  .hero-content{padding-top:120px}
+}
+@media (max-width:800px){
+  .navlinks{display:none}
+  .trust-grid{grid-template-columns:repeat(2,1fr)}
+  .trust-item:nth-child(2){border-right:0}
+  .about-grid,.visit-grid{grid-template-columns:1fr}
+  .review-grid{grid-template-columns:1fr}
+  .hero{min-height:620px}
+  .rating-card{right:4%;top:21%;padding:15px 17px}
+  .hero-content{padding-top:170px}
+  .menu-gallery{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:600px){
+  .logo-title{font-size:16px}
+  .logo-sub{font-size:8px}
+  .hero h1{font-size:3rem}
+  .script{font-size:2.7rem}
+  .hero-actions{flex-direction:column;align-items:flex-start}
+  .dishes{grid-template-columns:repeat(2,1fr)}
+  .dish-image{height:210px}
+  .about-points{grid-template-columns:1fr}
+  .about-point{border-right:0;border-bottom:1px solid rgba(203,164,81,.45)}
+  .about-point:last-child{border-bottom:0}
+  .menu-gallery{grid-template-columns:1fr}
+  .section{padding:64px 0}
+  .topbar .inner{flex-direction:column;gap:4px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="container inner"><span>AGARTALA • INDRA NAGAR • TRIPURA</span><a href="tel:+917005852954" style="color:#ead08e;text-decoration:none">CALL +91 70058 52954</a></div></div>
+
+<header>
+  <div class="container nav">
+    <a class="logo" href="#top">
+      <span class="logo-mark">✦</span>
+      <span><div class="logo-title">THE PARKLINE</div><div class="logo-sub">CLASSIC</div></span>
+    </a>
+    <nav class="navlinks">
+      <a href="#top">HOME</a><a href="#about">ABOUT US</a><a href="#signature">MENU</a><a href="#reviews">REVIEWS</a><a href="#visit">CONTACT</a>
+      <a class="cta cta-wine" href="tel:+917005852954">☎ CALL NOW</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="container hero-content">
+    <div class="script">Where Taste Meets</div>
+    <h1>Class & Comfort</h1>
+    <p>Good food, great ambience and memorable moments, all at THE PARKLINE CLASSIC in Agartala.</p>
+    <div class="hero-actions">
+      <button class="cta cta-wine" id="openMenuBtn">🍴 VIEW MENU</button>
+      <a class="cta cta-gold" href="https://maps.app.goo.gl/51QL7ZACMaBf3Dqq5" target="_blank" rel="noopener">📍 GET DIRECTIONS</a>
+    </div>
+  </div>
+  <div class="rating-card">
+    <div class="g">Google</div>
+    <div class="stars">★★★★★</div>
+    <strong style="font-size:26px">4.5</strong>
+    <small style="display:block;margin-top:4px">660 Reviews on Google</small>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="container trust-grid">
+    <div class="trust-item"><span class="trust-icon">◉</span><span>Multi Cuisine<br>Restaurant</span></div>
+    <div class="trust-item"><span class="trust-icon">✦</span><span>Indian Favourites<br>& Tandoori</span></div>
+    <div class="trust-item"><span class="trust-icon">◌</span><span>Family Friendly<br>Ambience</span></div>
+    <div class="trust-item"><span class="trust-icon">✧</span><span>Perfect for<br>Every Occasion</span></div>
+  </div>
+</section>
+
+<section class="section signature" id="signature">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Chef's Special</div>
+      <h2>SIGNATURE DISHES</h2>
+      <p>Some favourites to put on your list for the next visit.</p>
+    </div>
+
+    <div class="dishes">
+      <article class="dish-card">
+        <div class="dish-image"><img src="assets/menu/menu-07.jpg" alt="Butter chicken with naan presentation inspired by the Indian main course menu"></div>
+        <div class="dish-label"><h3>BUTTER CHICKEN<br>WITH NAAN</h3><span>Indian Favourite</span></div>
+      </article>
+      <article class="dish-card">
+        <div class="dish-image"><img src="assets/menu/menu-09.jpg" alt="Chicken biryani and rice menu selection"></div>
+        <div class="dish-label"><h3>CHICKEN<br>BIRYANI</h3><span>Rice & Biryani</span></div>
+      </article>
+      <article class="dish-card">
+        <div class="dish-image"><img src="assets/menu/menu-10.jpg" alt="Tandoori and kabab menu selection"></div>
+        <div class="dish-label"><h3>TANDOORI<br>CHICKEN</h3><span>Charcoal Favourites</span></div>
+      </article>
+      <article class="dish-card">
+        <div class="dish-image"><img src="assets/menu/menu-06.jpg" alt="Indian cuisine menu with paneer options"></div>
+        <div class="dish-label"><h3>PANEER<br>PREPARATIONS</h3><span>Vegetarian</span></div>
+      </article>
+      <article class="dish-card">
+        <div class="dish-image"><img src="assets/menu/menu-12.jpg" alt="Dessert menu including gulab jamun"></div>
+        <div class="dish-label"><h3>GULAB<br>JAMUN</h3><span>Dessert</span></div>
+      </article>
+      <article class="dish-card">
+        <div class="dish-image"><img src="assets/menu/menu-12.jpg" alt="Dessert and shake menu"></div>
+        <div class="dish-label"><h3>DESSERT &<br>ICE CREAM</h3><span>Sweet Finish</span></div>
+      </article>
+    </div>
+
+    <div class="center"><button class="cta cta-wine" id="openMenuBtn2">▣ EXPLORE FULL MENU</button></div>
+  </div>
+</section>
+
+<section class="section about" id="about">
+  <div class="container about-grid">
+    <div>
+      <div class="eyebrow" style="color:#e3c477">About Us</div>
+      <h2>A Dining Experience<br>You’ll Remember</h2>
+      <p>THE PARKLINE CLASSIC brings together a wide range of Indian, tandoori, oriental and continental choices in one welcoming destination.</p>
+      <div class="about-points">
+        <div class="about-point">✦<b>Quality Food</b></div>
+        <div class="about-point">◉<b>Comfortable Ambience</b></div>
+        <div class="about-point">✧<b>Great Service</b></div>
+      </div>
+    </div>
+    <div class="about-photo"><img src="assets/menu/menu-03.jpg" alt="THE PARKLINE CLASSIC menu and dining selection"></div>
+  </div>
+</section>
+
+<section class="section reviews" id="reviews">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Guest Reviews</div>
+      <h2>Loved by Our Guests</h2>
+      <p>Read the latest reviews on the live Google listing.</p>
+    </div>
+    <div class="review-grid">
+      <article class="review"><div class="review-top"><div class="avatar">S</div><div><strong>Sayan Biswas</strong><small>Google Review</small></div></div><div class="review-stars">★★★★★</div><blockquote>“The food was good and the staff was also good, especially Dipankar.”</blockquote></article>
+      <article class="review"><div class="review-top"><div class="avatar">A</div><div><strong>Ashwini Kumar Yadav</strong><small>Google Review</small></div></div><div class="review-stars">★★★★★</div><blockquote>“Meals are very delicious. I’ll wanna come again.”</blockquote></article>
+      <article class="review"><div class="review-top"><div class="avatar">S</div><div><strong>Susant Muhuri</strong><small>Google Review</small></div></div><div class="review-stars">★★★★★</div><blockquote>“Restaurant foods was also great. We had our breakfast n dinner there.”</blockquote></article>
+    </div>
+    <div class="center"><a class="cta cta-wine" href="https://maps.app.goo.gl/51QL7ZACMaBf3Dqq5" target="_blank" rel="noopener">READ MORE REVIEWS ON GOOGLE ↗</a></div>
+  </div>
+</section>
+
+<section class="section menu-banner">
+  <div class="container">
+    <div class="section-head" style="margin-bottom:18px">
+      <div class="eyebrow" style="color:#e1c473">The Complete Menu</div>
+      <h2>12 Pages. One Place.</h2>
+      <p>Browse the complete menu before you visit.</p>
+    </div>
+    <div class="center"><button class="cta cta-gold" id="openMenuBtn3">🍴 EXPLORE FULL MENU</button></div>
+  </div>
+</section>
+
+<section class="section visit" id="visit">
+  <div class="container visit-grid">
+    <div class="visit-card">
+      <div class="eyebrow" style="color:#e3c477">Plan Your Visit</div>
+      <h2>See You at the Table.</h2>
+      <ul class="info-list">
+        <li><strong>Address:</strong> Lenine Sharoni, A, Orient Chowmuhani, Jacksan Gate, K. Road, opposite to Saha Cycle, Indranagar, Agartala, Tripura 799001</li>
+        <li><strong>Phone:</strong> <a href="tel:+917005852954" style="color:#f0d58c;text-decoration:none">+91 70058 52954</a></li>
+        <li><strong>Hours:</strong> Listed as open 24 hours</li>
+        <li><strong>Google:</strong> 4.5★ • 660 reviews</li>
+      </ul>
+      <div class="hero-actions" style="margin-top:24px">
+        <a class="cta cta-wine" href="tel:+917005852954">CALL RESTAURANT</a>
+        <a class="cta cta-gold" href="https://maps.app.goo.gl/51QL7ZACMaBf3Dqq5" target="_blank" rel="noopener">GET DIRECTIONS</a>
+      </div>
+    </div>
+    <div class="map"><iframe title="THE PARKLINE CLASSIC location" loading="lazy" src="https://www.google.com/maps?q=THE%20PARKLINE%20CLASSIC%2C%20Agartala&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="container footer-row"><div>© 2026 THE PARKLINE CLASSIC • Agartala, Tripura</div><a href="https://maps.app.goo.gl/51QL7ZACMaBf3Dqq5" target="_blank" rel="noopener">LIVE GOOGLE LISTING ↗</a></div></footer>
+
+<div id="menuModal">
+  <div class="modal-inner">
+    <div class="modal-top">
+      <div><div class="eyebrow" style="color:#e3c477">THE PARKLINE CLASSIC</div><h2>Complete Menu</h2></div>
+      <button class="menu-close" id="closeMenu" aria-label="Close menu">×</button>
+    </div>
+    <div class="menu-gallery">
+      <figure><img src="assets/menu/menu-01.jpg" alt="THE PARKLINE CLASSIC menu page 1" loading="lazy"><figcaption>MENU PAGE 01</figcaption></figure><figure><img src="assets/menu/menu-02.jpg" alt="THE PARKLINE CLASSIC menu page 2" loading="lazy"><figcaption>MENU PAGE 02</figcaption></figure><figure><img src="assets/menu/menu-03.jpg" alt="THE PARKLINE CLASSIC menu page 3" loading="lazy"><figcaption>MENU PAGE 03</figcaption></figure><figure><img src="assets/menu/menu-04.jpg" alt="THE PARKLINE CLASSIC menu page 4" loading="lazy"><figcaption>MENU PAGE 04</figcaption></figure><figure><img src="assets/menu/menu-05.jpg" alt="THE PARKLINE CLASSIC menu page 5" loading="lazy"><figcaption>MENU PAGE 05</figcaption></figure><figure><img src="assets/menu/menu-06.jpg" alt="THE PARKLINE CLASSIC menu page 6" loading="lazy"><figcaption>MENU PAGE 06</figcaption></figure><figure><img src="assets/menu/menu-07.jpg" alt="THE PARKLINE CLASSIC menu page 7" loading="lazy"><figcaption>MENU PAGE 07</figcaption></figure><figure><img src="assets/menu/menu-08.jpg" alt="THE PARKLINE CLASSIC menu page 8" loading="lazy"><figcaption>MENU PAGE 08</figcaption></figure><figure><img src="assets/menu/menu-09.jpg" alt="THE PARKLINE CLASSIC menu page 9" loading="lazy"><figcaption>MENU PAGE 09</figcaption></figure><figure><img src="assets/menu/menu-10.jpg" alt="THE PARKLINE CLASSIC menu page 10" loading="lazy"><figcaption>MENU PAGE 10</figcaption></figure><figure><img src="assets/menu/menu-11.jpg" alt="THE PARKLINE CLASSIC menu page 11" loading="lazy"><figcaption>MENU PAGE 11</figcaption></figure><figure><img src="assets/menu/menu-12.jpg" alt="THE PARKLINE CLASSIC menu page 12" loading="lazy"><figcaption>MENU PAGE 12</figcaption></figure>
+    </div>
+  </div>
+</div>
+
+<div id="photoModal"><img id="photoPreview" src="" alt="Expanded menu page"><button class="menu-close" id="closePhoto" aria-label="Close image" style="position:fixed;top:18px;right:18px">×</button></div>
+
+<script>
+const menuModal=document.getElementById('menuModal');
+const photoModal=document.getElementById('photoModal');
+const preview=document.getElementById('photoPreview');
+function openMenu(){menuModal.classList.add('open');document.body.style.overflow='hidden';}
+function closeMenu(){menuModal.classList.remove('open');document.body.style.overflow='';}
+['openMenuBtn','openMenuBtn2','openMenuBtn3'].forEach(id=>document.getElementById(id)?.addEventListener('click',openMenu));
+document.getElementById('closeMenu').addEventListener('click',closeMenu);
+menuModal.addEventListener('click',e=>{if(e.target===menuModal)closeMenu();});
+document.querySelectorAll('.menu-gallery figure img').forEach(img=>img.addEventListener('click',()=>{
+  preview.src=img.src; photoModal.classList.add('open');
+}));
+function closePhoto(){photoModal.classList.remove('open');preview.src='';}
+document.getElementById('closePhoto').addEventListener('click',closePhoto);
+photoModal.addEventListener('click',e=>{if(e.target===photoModal)closePhoto();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closePhoto();closeMenu();}});
+</script>
+</body>
+</html>
