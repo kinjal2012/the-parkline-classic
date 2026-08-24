@@ -186,7 +186,7 @@ footer{background:#070f0c;color:#c9c0b2;padding:25px 0;font:12px Arial,sans-seri
     <h1>Class & Comfort</h1>
     <p>Good food, great ambience and memorable moments, all at THE PARKLINE CLASSIC in Agartala.</p>
     <div class="hero-actions">
-      <button class="cta cta-wine" id="openMenuBtn">🍴 VIEW MENU</button>
+      <a class="cta cta-wine" href="https://maps.app.goo.gl/51QL7ZACMaBf3Dqq5" target="_blank" rel="noopener">🍴 VIEW MENU ON GOOGLE MAPS</a>
       <a class="cta cta-gold" href="https://maps.app.goo.gl/51QL7ZACMaBf3Dqq5" target="_blank" rel="noopener">📍 GET DIRECTIONS</a>
     </div>
   </div>
@@ -242,7 +242,7 @@ footer{background:#070f0c;color:#c9c0b2;padding:25px 0;font:12px Arial,sans-seri
       </article>
     </div>
 
-    <div class="center"><button class="cta cta-wine" id="openMenuBtn2">▣ EXPLORE FULL MENU</button></div>
+    <div class="center"><a class="cta cta-wine" href="https://maps.app.goo.gl/51QL7ZACMaBf3Dqq5" target="_blank" rel="noopener">▣ VIEW FULL MENU</a></div>
   </div>
 </section>
 
@@ -282,10 +282,10 @@ footer{background:#070f0c;color:#c9c0b2;padding:25px 0;font:12px Arial,sans-seri
   <div class="container">
     <div class="section-head" style="margin-bottom:18px">
       <div class="eyebrow" style="color:#e1c473">The Complete Menu</div>
-      <h2>12 Pages. One Place.</h2>
-      <p>Browse the complete menu before you visit.</p>
+      <h2>The Complete Menu.</h2>
+      <p>Open the live Google Maps listing to view the restaurant’s complete menu, menu photos and latest details.</p>
     </div>
-    <div class="center"><button class="cta cta-gold" id="openMenuBtn3">🍴 EXPLORE FULL MENU</button></div>
+    <div class="center"><a class="cta cta-gold" href="https://maps.app.goo.gl/51QL7ZACMaBf3Dqq5" target="_blank" rel="noopener">🍴 VIEW FULL MENU ON GOOGLE MAPS</a></div>
   </div>
 </section>
 
@@ -312,36 +312,6 @@ footer{background:#070f0c;color:#c9c0b2;padding:25px 0;font:12px Arial,sans-seri
 
 <footer><div class="container footer-row"><div>© 2026 THE PARKLINE CLASSIC • Agartala, Tripura</div><a href="https://maps.app.goo.gl/51QL7ZACMaBf3Dqq5" target="_blank" rel="noopener">LIVE GOOGLE LISTING ↗</a></div></footer>
 
-<div id="menuModal">
-  <div class="modal-inner">
-    <div class="modal-top">
-      <div><div class="eyebrow" style="color:#e3c477">THE PARKLINE CLASSIC</div><h2>Complete Menu</h2></div>
-      <button class="menu-close" id="closeMenu" aria-label="Close menu">×</button>
-    </div>
-    <div class="menu-gallery">
-      <figure><img src="assets/menu/menu-01.jpg" alt="THE PARKLINE CLASSIC menu page 1" loading="lazy"><figcaption>MENU PAGE 01</figcaption></figure><figure><img src="assets/menu/menu-02.jpg" alt="THE PARKLINE CLASSIC menu page 2" loading="lazy"><figcaption>MENU PAGE 02</figcaption></figure><figure><img src="assets/menu/menu-03.jpg" alt="THE PARKLINE CLASSIC menu page 3" loading="lazy"><figcaption>MENU PAGE 03</figcaption></figure><figure><img src="assets/menu/menu-04.jpg" alt="THE PARKLINE CLASSIC menu page 4" loading="lazy"><figcaption>MENU PAGE 04</figcaption></figure><figure><img src="assets/menu/menu-05.jpg" alt="THE PARKLINE CLASSIC menu page 5" loading="lazy"><figcaption>MENU PAGE 05</figcaption></figure><figure><img src="assets/menu/menu-06.jpg" alt="THE PARKLINE CLASSIC menu page 6" loading="lazy"><figcaption>MENU PAGE 06</figcaption></figure><figure><img src="assets/menu/menu-07.jpg" alt="THE PARKLINE CLASSIC menu page 7" loading="lazy"><figcaption>MENU PAGE 07</figcaption></figure><figure><img src="assets/menu/menu-08.jpg" alt="THE PARKLINE CLASSIC menu page 8" loading="lazy"><figcaption>MENU PAGE 08</figcaption></figure><figure><img src="assets/menu/menu-09.jpg" alt="THE PARKLINE CLASSIC menu page 9" loading="lazy"><figcaption>MENU PAGE 09</figcaption></figure><figure><img src="assets/menu/menu-10.jpg" alt="THE PARKLINE CLASSIC menu page 10" loading="lazy"><figcaption>MENU PAGE 10</figcaption></figure><figure><img src="assets/menu/menu-11.jpg" alt="THE PARKLINE CLASSIC menu page 11" loading="lazy"><figcaption>MENU PAGE 11</figcaption></figure><figure><img src="assets/menu/menu-12.jpg" alt="THE PARKLINE CLASSIC menu page 12" loading="lazy"><figcaption>MENU PAGE 12</figcaption></figure>
-    </div>
-  </div>
-</div>
 
-<div id="photoModal"><img id="photoPreview" src="" alt="Expanded menu page"><button class="menu-close" id="closePhoto" aria-label="Close image" style="position:fixed;top:18px;right:18px">×</button></div>
-
-<script>
-const menuModal=document.getElementById('menuModal');
-const photoModal=document.getElementById('photoModal');
-const preview=document.getElementById('photoPreview');
-function openMenu(){menuModal.classList.add('open');document.body.style.overflow='hidden';}
-function closeMenu(){menuModal.classList.remove('open');document.body.style.overflow='';}
-['openMenuBtn','openMenuBtn2','openMenuBtn3'].forEach(id=>document.getElementById(id)?.addEventListener('click',openMenu));
-document.getElementById('closeMenu').addEventListener('click',closeMenu);
-menuModal.addEventListener('click',e=>{if(e.target===menuModal)closeMenu();});
-document.querySelectorAll('.menu-gallery figure img').forEach(img=>img.addEventListener('click',()=>{
-  preview.src=img.src; photoModal.classList.add('open');
-}));
-function closePhoto(){photoModal.classList.remove('open');preview.src='';}
-document.getElementById('closePhoto').addEventListener('click',closePhoto);
-photoModal.addEventListener('click',e=>{if(e.target===photoModal)closePhoto();});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){closePhoto();closeMenu();}});
-</script>
 </body>
 </html>
